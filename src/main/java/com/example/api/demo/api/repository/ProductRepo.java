@@ -18,6 +18,7 @@ import java.util.concurrent.ThreadLocalRandom;
 public class ProductRepo {
     private final Collection<Product> productList = new ArrayList<>();
 
+
     public ProductRepo(){
         productList.addAll(getInitialProductList());
     }
